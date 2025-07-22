@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # Northern Trust 2025 Mission & Strategic Goals
 
 A modern, interactive web application showcasing Northern Trust's 2025 mission and strategic goals. Built with Vite, JavaScript, and Tailwind CSS, this application demonstrates our commitment to transforming ideas into action through service, expertise, and integrity.
